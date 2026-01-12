@@ -2,7 +2,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0f2027&height=220&section=header&text=Hi,%20I'm%20Sabeer%20Anwer%20Meeran!&fontSize=35&fontColor=ffffff&animation=fadeIn" />
 </p>
-
 <h3 align="center">Computer Science Engineering Graduate (2025)</h3>
 <h4 align="center">Full Stack Developer | AI & ML Enthusiast</h4>
 
@@ -12,7 +11,6 @@
 
 I’m **Sabeer Anwer Meeran**, a **CSE Graduate (2025)** passionate about building  
 **full-stack applications, AI-powered systems, and data-driven solutions**.
-
 I enjoy working on real-world projects that combine **clean UI, strong backend logic, and intelligent AI features**.
 
 ---
